@@ -1,1 +1,1 @@
-Welcome to the PocketminePluginDev wiki!
+Welcome to the Pocketmine Plugin Development wiki!
